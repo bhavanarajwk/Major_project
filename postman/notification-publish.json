@@ -1,0 +1,15 @@
+{
+  "info": { "name": "Notification Publish", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json" },
+  "item": [{
+    "name": "Publish to Kafka (leave-request-created)",
+    "request": {
+      "method": "POST",
+      "header": [{ "key": "Content-Type", "value": "application/json" }],
+      "body": {
+        "mode": "raw",
+        "raw": "{\n  \"topic\": \"leave-request-created\",\n  \"payload\": \"{\\\"managerEmail\\\":\\\"manager@webknot.in\\\",\\\"employeeName\\\":\\\"John\\\",\\\"fromDate\\\":\\\"2025-02-10\\\",\\\"toDate\\\":\\\"2025-02-10\\\"}\"\n}"
+      },
+      "url": { "raw": "http://localhost:8088/api/v1/notifications/publish", "host": ["localhost"], "port": "8088", "path": ["api", "v1", "notifications", "publish"] }
+    }
+  }]
+}

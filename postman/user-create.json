@@ -1,0 +1,19 @@
+{
+  "info": { "name": "User Create", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json" },
+  "item": [{
+    "name": "Create User (Admin)",
+    "request": {
+      "method": "POST",
+      "header": [
+        { "key": "Content-Type", "value": "application/json" },
+        { "key": "Authorization", "value": "Bearer {{accessToken}}" },
+        { "key": "X-Admin-Password", "value": "admin" }
+      ],
+      "body": {
+        "mode": "raw",
+        "raw": "{\n  \"email\": \"user@webknot.in\",\n  \"employeeId\": \"EMP001\",\n  \"fullName\": \"Test User\",\n  \"userType\": \"EMPLOYEE\",\n  \"password\": \"password123\",\n  \"roles\": [\"EMPLOYEE\"]\n}"
+      },
+      "url": { "raw": "http://localhost:8082/api/v1/users", "host": ["localhost"], "port": "8082", "path": ["api", "v1", "users"] }
+    }
+  }]
+}

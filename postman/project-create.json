@@ -1,0 +1,18 @@
+{
+  "info": { "name": "Project Create", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json" },
+  "item": [{
+    "name": "Create Project",
+    "request": {
+      "method": "POST",
+      "header": [
+        { "key": "Content-Type", "value": "application/json" },
+        { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+      ],
+      "body": {
+        "mode": "raw",
+        "raw": "{\n  \"projectCode\": \"PRJ001\",\n  \"projectName\": \"Web Application\",\n  \"projectType\": \"CLIENT\",\n  \"description\": \"Main web app\"\n}"
+      },
+      "url": { "raw": "http://localhost:8083/api/v1/projects", "host": ["localhost"], "port": "8083", "path": ["api", "v1", "projects"] }
+    }
+  }]
+}

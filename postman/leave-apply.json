@@ -1,0 +1,18 @@
+{
+  "info": { "name": "Leave Apply", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json" },
+  "item": [{
+    "name": "Apply Leave",
+    "request": {
+      "method": "POST",
+      "header": [
+        { "key": "Content-Type", "value": "application/json" },
+        { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+      ],
+      "body": {
+        "mode": "raw",
+        "raw": "{\n  \"leaveType\": \"LEAVE\",\n  \"fromDate\": \"2025-02-10\",\n  \"toDate\": \"2025-02-10\",\n  \"halfDay\": false,\n  \"comments\": \"Personal\"\n}"
+      },
+      "url": { "raw": "http://localhost:8085/api/v1/leaves", "host": ["localhost"], "port": "8085", "path": ["api", "v1", "leaves"] }
+    }
+  }]
+}
