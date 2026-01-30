@@ -1,0 +1,18 @@
+{
+  "info": { "name": "Request Create", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json" },
+  "item": [{
+    "name": "Create Request (LEAVE/WFH/COMP_OFF)",
+    "request": {
+      "method": "POST",
+      "header": [
+        { "key": "Content-Type", "value": "application/json" },
+        { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+      ],
+      "body": {
+        "mode": "raw",
+        "raw": "{\n  \"requestType\": \"LEAVE\",\n  \"fromDate\": \"2025-02-15\",\n  \"toDate\": \"2025-02-15\",\n  \"halfDay\": false,\n  \"comments\": \"Personal leave\",\n  \"referenceFileUrl\": null\n}"
+      },
+      "url": { "raw": "http://localhost:8087/api/v1/requests", "host": ["localhost"], "port": "8087", "path": ["api", "v1", "requests"] }
+    }
+  }]
+}
